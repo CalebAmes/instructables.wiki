@@ -22,7 +22,7 @@ Display the message "Invalid Login, please try again."
 Should log in use session-based or use token-based authentication?  
 We will use token-based authentication via OAuth
 
-## Acceptance Criteria
+### Acceptance Criteria
 Given that I'm a logged-out user and I'm on the /login route:
 
 There will be a button that says "Login with Google".
@@ -59,7 +59,7 @@ What happens if the user enters the wrong password confirmation?
 
 An error will be displayed to the user and they will be prompted to try again
 
-## Acceptance Criteria
+### Acceptance Criteria
 Given that I'm a user who has not signed up yet and when I'm on the /sign up route
 
 Then there will be a sign up form with an email, username, and password field and a "Sign Up" button to submit the form.
@@ -128,7 +128,7 @@ Will we allow users to view other users shelves?
 
 Yes, you can view other user's shelves to discover new podcasts
 
-## Acceptance Criteria
+### Acceptance Criteria
 Given that I am a Logged in user I want to interact with projects.
 
 As a logged-in user I want to be able to view projects posted by pages I follow, sorted by category so that I can click on the projects to be redirected to that user podcasts/:id page
@@ -150,7 +150,7 @@ interested in
 hated
 loved
 
-## Acceptance Criteria
+### Acceptance Criteria
 Given that I am a Logged in user I want to interact with the status
 
 As a user I want to be able to see an icon next to a podcast name that references a status so that I can review the podcasts that I favorited, go back to the ones I am interested in or add a review if I have not already
@@ -190,7 +190,7 @@ As a user I want to be able to delete my old reviews
 When a review is at max length any additional characters will not be entered and the user is given an error message letting them know
 
 
-## Projects
+### Projects
 ### Questions:
 What is included in the user's pod page?
 User's shelf's are the podcasts that they have chosen.
