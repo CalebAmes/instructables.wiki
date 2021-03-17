@@ -36,3 +36,5 @@
 ## Bonus:
 * Featured projects
 * Google auth
+* Follow Categories //Discovery page
+
