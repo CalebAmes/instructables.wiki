@@ -29,6 +29,6 @@
   * dynamic navbar with animation like on the site
 
 
-##Bonus:
+## Bonus:
 * Featured projects
 * Google auth
