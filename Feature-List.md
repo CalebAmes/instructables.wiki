@@ -25,6 +25,10 @@
 ### Starring projects
   * users should be able to star projects to save and easily find later
 
+### User Profile
+  * users should have a profile that they can edit
+  > * users should be able to see their starred projects, published projects, and comments from user profile
+
 ### Nav bar/nested nav bar
   * dynamic navbar with animation like on the site
 
