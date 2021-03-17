@@ -2,33 +2,33 @@ Instructables
 * User login with authorization
   >users should be able to sign up with a username, email, and password
 
-* projects
+* Projects
   >users can publish projects
 
-*commenting on projects
+* Commenting on projects
   >users can comment on other users projects
   >users can see their previous comments
 
-*drag and drop images and embedded video URL for projects
+* Drag and drop images and embedded video URL for projects
   >use aws to store photos
   >implement a way for users to watch videos without leaving the site
 
-*adding steps to your project
+* Adding steps to your project
   >users should be able to format the steps of their project
 
-*searching for projects by keywords
+* Searching for projects by keywords
   >using a search bar users should be able to find projects that they are interested in
 
-*categories
+* Categories
   >projects should fit into categories and users should be able to go to a category page and see projects in that category
 
-*starring projects
+* Starring projects
   >users should be able to star projects to save and easily find later
 
-*nav bar/nested nav bar
+* Nav bar/nested nav bar
   >dynamic navbar with animation like on the site
 
 
 Bonus:
-*featured projects
-*google auth
+* Featured projects
+* Google auth
