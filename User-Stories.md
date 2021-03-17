@@ -1,11 +1,11 @@
 # -----UNDER CONSTRUCTION-----
 
 # Login
-As an unauthorized user, I want to be able to login to the website via Google OAuth, so that I can access my private information.
+As an unauthorized user, I want to be able to login to the website via /login, so that I can access my private information.
 
 ### Questions
 Will the user enter a username or an email address to login?  
-User will login via Google OAuth.
+User will login via username or email.
 
 What routes will we use for login?  
 User will login via /login route
@@ -14,111 +14,139 @@ Where should the user be redirected after login?
 User will be redirected to /home
 
 Will we allow OAuth authentication via a third party?  
-Yes, we will allow OAuth via Google.
+Not at this moment, perhaps in a later release.
 
 What happens if the user doesn't exist yet?  
 Display the message "Invalid Login, please try again."
 
 Should log in use session-based or use token-based authentication?  
-We will use token-based authentication via OAuth
+TBD
+
+Should this story include allowing a user to reset their password?  
+No, a user will not be able to reset their password right now.
+
+When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button  
+Then at the top of the form, I will see a red message "Invalid Login, please try again."
 
 ### Acceptance Criteria
 Given that I'm a logged-out user and I'm on the /login route:
 
-There will be a button that says "Login with Google".
-This button will take you to another place where Google will log you in when you press "Accept" or "Allow", something like that.
-Then I will be redirected to the homepage at the / route.
+There will be a form with e-mail, username and password fields.  
+Upon filling out form with valid credentials and submitting, I will be redirected to the homepage at the / route.
 
 Given that I am a logged-in user when I refresh the homepage at the / route
 Then I will still be logged in
 
-Given that I am a logged-out user when I try to navigate to the homepage at the / route
-Then I will be redirected to the /login route
+Given that I am a logged-out user when I try to publish a project at the /create route
+Then I will be prompted to login or sign up.
 
 # Sign up
-As an unauthorized user, I want to be able to sign up for the website via Google OAuth, so that I may access Instructables.
+As an unauthorized user, I want to be able to sign up for the website via /signup, so that I may access Instructables.
 
 * ### Questions  
 
-*Will the user enter a username and an email address to sign up?
-    -Yes a user will login with an email but will be displayed by a username
+* Will the user enter a username and an email address to sign up?
+    -Yes a user will enter a username and an email address to sign up.
 
-*Will we confirm their password during sign up?
-    -Yes the user will be prompted to confirm their password
+* Will we confirm their password during sign up?
+    - Yes the user will be prompted to confirm their password.
 
-What routes should we use for sign up?
+What routes should we use for sign up?  
+We will use /signup for the route
 
-We will use /sign up for the route
-Where should the user be redirected after sign up?
+Where should the user be redirected after sign up?  
+User will be redirected to the homepage at the / route.
 
-User will be redirected to their new profile page
-What happens if the user with the username or email already exists?
-
+What happens if the user with the username or email already exists?  
 An error will be displayed to the user and they will be prompted to try again
-What happens if the user enters the wrong password confirmation?
 
+What happens if the user enters the wrong password confirmation?  
 An error will be displayed to the user and they will be prompted to try again
 
 ### Acceptance Criteria
-Given that I'm a user who has not signed up yet and when I'm on the /sign up route
+Given that I'm a user who has not signed up yet and when I'm on the /signup route  
+Then there will be a sign up form with an email, username, and password field, and a "Sign Up" button to submit the form.  
 
-Then there will be a sign up form with an email, username, and password field and a "Sign Up" button to submit the form.
-When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
-
+When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button  
 Then at the top of the form, I will see a red message that tells the user that the email or username already exists.
-When I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
 
+When I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button  
 Then at the top of the form, I will see a red message that tells the user that the password must be at least 6 characters long.
-When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
 
-Then I will be redirected to the users profile page at the /profile route.
-Given that I am a user that just signed up when I refresh the homepage at the / route
+When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button  
+Then I will be redirected to the home page at the / route.
 
+Given that I am a user that just signed up, when I refresh the homepage at the / route
 Then I will still be logged in
-Logout
-As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
+
+# Logout
+As a logged-in user, I want to logout via a button on the profile drop-down on the navigation bar.
 
 ### Questions
 What page will the user be sent to after being logged out?
-The user will be redirected to the login page so the next user can seamlessly access their profile.
-Where will the logout button be located?
+The user will be redirected to the home page at the / route.
 
-The logout button will be located in the navbar for ease of access.
-Will there be a feature that will log an inactive user out of the application?
+Where will the logout button be located?  
+The logout button will be located in the profile drop-down on the navbar.
 
+Will there be a feature that will log an inactive user out of the application?  
 We will not be implementing an auto logout feature for inactive users at this time.
-Acceptance Criteria
-Given that I am a Logged in user when I attempt to log out
 
-Then I will be redirected to the log in page as a logged out user
-Pod Feed
-As a logged-in user, I want to be able to see my own personalized list of favorite / followed podcasts so that I can keep up with my personal pod adventures.
+### Acceptance Criteria
+Given that I am a Logged in user when I attempt to log out  
+Then I will be redirected to home page at the / route as a logged out user
+
+
+# Discover Projects
+As a logged-in or logged-out user, I want to be able to see a list of featured projects organized by category.
 
 ### Questions
-Will the users need to sign in to view the Pod Feed?
+Will the users need to sign in to view the projects?
+No, a user can view the projects without being logged in.
 
-Yes, in order to view the Pod Feed the user must log in.
-Will the Pod Feed be organized by genre?
+Will the Projects be organized by category?  
+Yes, the Projects will be organized by category
 
-Yes, the Pod Feed will be organized by genre
-How many podcasts will the Pod Feed display?
+How many projects will the home page display?
+There will be four projects displayed from each category.
 
-The Pod Feed will display ten podcasts at a time.
-Will the Pod Feed include small snippets of reviews that users submitted?
+Will the home page show how many favorites a project has?
+Yes, the user will see how many favorites a project has on the home page.
 
-Yes, the currently logged in user will be able to view a small portion of users reviews.
-Will the Pod Feed include each displayed podcasts status?
+### Acceptance Criteria
+Given that I am a logged-in user, I want to interact with the project feed on the home page.
 
-Yes, the currently logged in user will be able to view the status of a podcast in the Pod Feed.
+As a user I want the feed to update with new projects
+As a user I want to be able to filter the projects by category
+As a user I want to be able to see the comments and favorites associated with each project in the feed
 
-Acceptance Criteria
-Given that I am a Logged in user I want to interact with the list that are not already on the users shelf
 
-As a user I want the feed to update with new podcasts
-As a user I want to be able to filter the podcasts by genre
-As a user I want to be able to see the reviews associated with each podcast in the feed
-Your Podcasts
-As a logged-in user, I want to be able to keep track of and view my currently filtered podcasts so that I can be organized.
+# Your Instructables
+
+### Acceptance Criteria
+As a logged-in user, I want to create a new instructable.
+
+### Questions 
+
+Will a logged-in a user be able to post an instructable?  
+Yes, a logged-in user will be able to post an instructable.
+
+Can a logged-in user post an instructable without an image?
+No, an instructable must contain at least one image in it's introduction.
+
+Can a logged-in user post an instructable without any keywords?
+No, an instructable must have at least two keywords.
+
+Can a logged-in user post an instructable without a category?
+No, an instructable must have a category.
+
+Can a logged-in user post an instructable with any old title?
+An instructable's title must be unique.
+
+Will a logged-in user be able to preview their instructable before posting?
+Yes, A user will be able to preview an instructable before posting.
+
+As a logged-in user, I want to be able to keep track of and view my currently posted projects so that I can edit my work.
 
 ### Questions
 Will the users need to sign in to view their shelf?
@@ -155,7 +183,9 @@ Given that I am a Logged in user I want to interact with the status
 
 As a user I want to be able to see an icon next to a podcast name that references a status so that I can review the podcasts that I favorited, go back to the ones I am interested in or add a review if I have not already
 As a user I want to be able to see all of the podcasts with that I have given that status to so that I can look back on the podcasts that I either liked or was interested in in the past
-Pod Reviews
+
+
+# Project Comments
 As a logged-in user, I want to be able to view/post reviews on the hottest podcasts so that I can feel amazing.
 
 ### Questions
