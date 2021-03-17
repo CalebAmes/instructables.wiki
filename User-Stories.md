@@ -1,6 +1,6 @@
 # -----UNDER CONSTRUCTION-----
 
-## Login
+# Login
 As an unauthorized user, I want to be able to login to the website via Google OAuth, so that I can access my private information.
 
 ### Questions
@@ -22,8 +22,8 @@ Display the message "Invalid Login, please try again."
 Should log in use session-based or use token-based authentication?  
 We will use token-based authentication via OAuth
 
-### Acceptance Criteria
-Given that I'm a logged-out user and I'm on the /login route
+## Acceptance Criteria
+Given that I'm a logged-out user and I'm on the /login route:
 
 There will be a button that says "Login with Google".
 This button will take you to another place where Google will log you in when you press "Accept" or "Allow", something like that.
@@ -35,16 +35,17 @@ Then I will still be logged in
 Given that I am a logged-out user when I try to navigate to the homepage at the / route
 Then I will be redirected to the /login route
 
-## Sign up
+# Sign up
 As an unauthorized user, I want to be able to sign up for the website via Google OAuth, so that I may access Instructables.
 
-### Questions
-Will the user enter a username and an email address to sign up?
+* ### Questions  
 
-Yes a user will login with an email but will be displayed by a username
-Will we confirm their password during sign up?
+*Will the user enter a username and an email address to sign up?
+    -Yes a user will login with an email but will be displayed by a username
 
-Yes the user will be prompted to confirm their password
+*Will we confirm their password during sign up?
+    -Yes the user will be prompted to confirm their password
+
 What routes should we use for sign up?
 
 We will use /sign up for the route
@@ -57,7 +58,8 @@ An error will be displayed to the user and they will be prompted to try again
 What happens if the user enters the wrong password confirmation?
 
 An error will be displayed to the user and they will be prompted to try again
-Acceptance Criteria
+
+## Acceptance Criteria
 Given that I'm a user who has not signed up yet and when I'm on the /sign up route
 
 Then there will be a sign up form with an email, username, and password field and a "Sign Up" button to submit the form.
@@ -108,6 +110,7 @@ Yes, the currently logged in user will be able to view a small portion of users 
 Will the Pod Feed include each displayed podcasts status?
 
 Yes, the currently logged in user will be able to view the status of a podcast in the Pod Feed.
+
 Acceptance Criteria
 Given that I am a Logged in user I want to interact with the list that are not already on the users shelf
 
@@ -125,10 +128,10 @@ Will we allow users to view other users shelves?
 
 Yes, you can view other user's shelves to discover new podcasts
 
-### Acceptance Criteria
+## Acceptance Criteria
 Given that I am a Logged in user I want to interact with projects.
 
-As a logged-in user I want to be able to view all the podcasts I have, sorted by genre so that I can click on the podcasts to be redirected to that podcast's podcasts/:id page
+As a logged-in user I want to be able to view projects posted by pages I follow, sorted by category so that I can click on the projects to be redirected to that user podcasts/:id page
 As a user I want to be able to click on every podcast on my shelf to be redirected to the podcast page so that I can review that podcast, favorite or change that podcast's reviews
 As a user I want to be able to view all the podcasts that I have reviewed so that I can can edit or review them
 As a user I want to be able to view all the podcasts that I have added a status onto so that I can change that podcasts status
@@ -147,7 +150,7 @@ interested in
 hated
 loved
 
-### Acceptance Criteria
+## Acceptance Criteria
 Given that I am a Logged in user I want to interact with the status
 
 As a user I want to be able to see an icon next to a podcast name that references a status so that I can review the podcasts that I favorited, go back to the ones I am interested in or add a review if I have not already
