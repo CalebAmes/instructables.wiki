@@ -4,29 +4,26 @@
 As an unauthorized user, I want to be able to login to the website via /login, so that I can access my private information.
 
 ### Questions
-Will the user enter a username or an email address to login?  
-User will login via username or email.
+* Will the user enter a username or an email address to login?  
+    - User will login via username or email.
 
-What routes will we use for login?  
-User will login via /login route
+* What routes will we use for login?  
+    - User will login via /login route
 
-Where should the user be redirected after login?  
-User will be redirected to /home
+* Where should the user be redirected after login?  
+    - User will be redirected to /home
 
-Will we allow OAuth authentication via a third party?  
-Not at this moment, perhaps in a later release.
+* Will we allow OAuth authentication via a third party?  
+    - Not at this moment, perhaps in a later release.
 
-What happens if the user doesn't exist yet?  
-Display the message "Invalid Login, please try again."
+* What happens if the user doesn't exist yet?  
+    - Display the message "Invalid Login, please try again."
 
-Should log in use session-based or use token-based authentication?  
-TBD
+* Should log in use session-based or use token-based authentication?  
+    - TBD
 
-Should this story include allowing a user to reset their password?  
-No, a user will not be able to reset their password right now.
-
-When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button  
-Then at the top of the form, I will see a red message "Invalid Login, please try again."
+* Will a user be able to reset their password?  
+    - No, a user will not be able to reset their password right now.
 
 ### Acceptance Criteria
 Given that I'm a logged-out user and I'm on the /login route:
@@ -40,28 +37,32 @@ Then I will still be logged in
 Given that I am a logged-out user when I try to publish a project at the /create route
 Then I will be prompted to login or sign up.
 
+When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button  
+Then at the top of the form, I will see a red message "Invalid Login, please try again."
+
+
 # Sign up
 As an unauthorized user, I want to be able to sign up for the website via /signup, so that I may access Instructables.
 
-* ### Questions  
+### Questions  
 
 * Will the user enter a username and an email address to sign up?
-    -Yes a user will enter a username and an email address to sign up.
+    - Yes a user will enter a username and an email address to sign up.
 
 * Will we confirm their password during sign up?
     - Yes the user will be prompted to confirm their password.
 
-What routes should we use for sign up?  
-We will use /signup for the route
+* What routes should we use for sign up?  
+    - We will use /signup for the route
 
-Where should the user be redirected after sign up?  
-User will be redirected to the homepage at the / route.
+* Where should the user be redirected after sign up?  
+    - User will be redirected to the homepage at the / route.
 
-What happens if the user with the username or email already exists?  
-An error will be displayed to the user and they will be prompted to try again
+* What happens if the user with the username or email already exists?  
+    - An error will be displayed to the user and they will be prompted to try again
 
-What happens if the user enters the wrong password confirmation?  
-An error will be displayed to the user and they will be prompted to try again
+* What happens if the user enters the wrong password confirmation?  
+    - An error will be displayed to the user and they will be prompted to try again
 
 ### Acceptance Criteria
 Given that I'm a user who has not signed up yet and when I'm on the /signup route  
@@ -79,18 +80,19 @@ Then I will be redirected to the home page at the / route.
 Given that I am a user that just signed up, when I refresh the homepage at the / route
 Then I will still be logged in
 
+
 # Logout
 As a logged-in user, I want to logout via a button on the profile drop-down on the navigation bar.
 
 ### Questions
-What page will the user be sent to after being logged out?
-The user will be redirected to the home page at the / route.
+* What page will the user be sent to after being logged out?
+    - The user will be redirected to the home page at the / route.
 
-Where will the logout button be located?  
-The logout button will be located in the profile drop-down on the navbar.
+* Where will the logout button be located?  
+    - The logout button will be located in the profile drop-down on the navbar.
 
-Will there be a feature that will log an inactive user out of the application?  
-We will not be implementing an auto logout feature for inactive users at this time.
+* Will there be a feature that will log an inactive user out of the application?  
+    - We will not be implementing an auto logout feature for inactive users at this time.
 
 ### Acceptance Criteria
 Given that I am a Logged in user when I attempt to log out  
@@ -123,60 +125,51 @@ As a user I want to be able to see the comments and favorites associated with ea
 
 # Your Instructables
 
-### Acceptance Criteria
 As a logged-in user, I want to create a new instructable.
 
 ### Questions 
 
-Will a logged-in a user be able to post an instructable?  
-Yes, a logged-in user will be able to post an instructable.
+* Will a logged-in a user be able to post an instructable?  
+    - Yes, a logged-in user will be able to post an instructable.
 
-Can a logged-in user post an instructable without an image?
-No, an instructable must contain at least one image in it's introduction.
+* Can a logged-in user post an instructable without an image?
+    - No, an instructable must contain at least one image in it's introduction.
 
-Can a logged-in user post an instructable without any keywords?
-No, an instructable must have at least two keywords.
+* Can a logged-in user post an instructable without any keywords?
+    - No, an instructable must have at least two keywords.
 
-Can a logged-in user post an instructable without a category?
-No, an instructable must have a category.
+* Can a logged-in user post an instructable without a category?
+    - No, an instructable must have a category.
 
-Can a logged-in user post an instructable with any old title?
-An instructable's title must be unique.
+* Can a logged-in user post an instructable with any old title?
+    - An instructable's title must be unique.
 
-Will a logged-in user be able to preview their instructable before posting?
-Yes, A user will be able to preview an instructable before posting.
+* Will a logged-in user be able to preview their instructable before posting?
+    - Yes, A user will be able to preview an instructable before posting.
 
 As a logged-in user, I want to be able to keep track of and view my currently posted projects so that I can edit my work.
 
 ### Questions
-Will the users need to sign in to view their shelf?
 
-Yes, in order to view their podcasts the user must log in.
-Will we allow users to view other users shelves?
+* Will a logged-in user be able to edit their past instructables?
+    - Yes, a logged-in user will be able to edit their instructables.
 
-Yes, you can view other user's shelves to discover new podcasts
+* Will a user need to sign in to view their instructables?
+    - Yes, in order to view their instructables, a user must log in.
+
+* Will a logged-in user be able to view other users' instructables?
+    - Yes, a logged-in user can view other users' instructables but cannot edit them.
 
 ### Acceptance Criteria
 Given that I am a Logged in user I want to interact with projects.
 
-As a logged-in user I want to be able to view projects posted by pages I follow, sorted by category so that I can click on the projects to be redirected to that user podcasts/:id page
-As a user I want to be able to click on every podcast on my shelf to be redirected to the podcast page so that I can review that podcast, favorite or change that podcast's reviews
-As a user I want to be able to view all the podcasts that I have reviewed so that I can can edit or review them
-As a user I want to be able to view all the podcasts that I have added a status onto so that I can change that podcasts status
-Type
-As a logged-in user, I want to be able to track my media consumption so that I can continue to grow my podcast library.
+As a logged-in user I want to be able to view projects posted by pages I follow, sorted by category so that I can click on the projects to be redirected to that /instructables/:id page
 
-### Questions
-Can users add more types to their shelf?
+As a user I want to be able to click on every project on my favorites list to be redirected to the instructables page so that I can comment on that instructable, or change that instructable's status.
 
-No, each shelf will have one type
-How many types will a user have?
+As a user I want to be able to view all the instructables that I have tried so that I can can comment on them.
 
-A user will have four types called:
-listened
-interested in
-hated
-loved
+As a user I want to be able to view all the projects that I have favorited so that I can find it later or change that projects status
 
 ### Acceptance Criteria
 Given that I am a Logged in user I want to interact with the status
