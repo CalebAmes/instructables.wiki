@@ -1,5 +1,3 @@
-# -----UNDER CONSTRUCTION-----
-
 # Login
 
 As an unauthorized user, I want to be able to login to the website via /login, so that I can access my private information.
@@ -139,8 +137,8 @@ As a logged-in or logged-out user, I want to be able to see a list of featured p
 
   - Yes, the user will see how many favorites a project has on the home page.
 
-- Will a logged-in user be able to view other users' instructables?
-  - Yes, a logged-in user can view other users' instructables but cannot edit them.
+- Will a logged-in user be able to view other users' projects?
+  - Yes, a logged-in user can view other users' projects but cannot edit them.
 
 ### Acceptance Criteria
 
@@ -154,51 +152,51 @@ As a user I want to be able to see the comments and favorites associated with ea
 
 Given that I am a Logged in user I want to interact with projects.
 
-As a logged-in user I want to be able to view projects, sorted by category so that I can click on the projects to be redirected to that /instructables/:id page
+As a logged-in user I want to be able to view projects, sorted by category so that I can click on the projects to be redirected to that /projects/:id page
 
-As a user I want to be able to view all the instructables that I have tried so that I can can comment on them.
+As a user I want to be able to view all the projects that I have tried so that I can can comment on them.
 
-# Your Instructables
+# Your Projects
 
-As a logged-in user, I want to create a new instructable.
+As a logged-in user, I want to create a new project.
 
 ### Questions
 
-- Will a logged-in a user be able to post an instructable?
+- Will a logged-in a user be able to post a project?
 
-  - Yes, a logged-in user will be able to post an instructable.
+  - Yes, a logged-in user will be able to post a project.
 
-- Can a logged-in user post an instructable without an image?
+- Can a logged-in user post a project without an image?
 
-  - No, an instructable must contain at least one image in it's introduction.
+  - No, a project must contain at least one image in it's introduction.
 
-- Can a logged-in user post an instructable without any keywords?
+- Can a logged-in user post a project without any keywords?
 
-  - No, an instructable must have at least two keywords.
+  - No, a project must have at least two keywords.
 
-- Can a logged-in user post an instructable without a category?
+- Can a logged-in user post a project without a category?
 
-  - No, an instructable must have a category.
+  - No, a project must have a category.
 
-- Can a logged-in user post an instructable with any old title?
+- Can a logged-in user post a project with any old title?
 
-  - An instructable's title must be unique.
+  - A project's title must be unique.
 
-- Will a logged-in user be able to preview their instructable before posting?
+- Will a logged-in user be able to preview their project before posting?
 
-  - Yes, A user will be able to preview an instructable before posting.
+  - Yes, A user will be able to preview a project before posting.
 
-- Will a logged-in user be able to edit their past instructables?
+- Will a logged-in user be able to edit their past projects?
 
-  - Yes, a logged-in user will be able to edit their instructables.
+  - Yes, a logged-in user will be able to edit their projects.
 
-- Will a user need to sign in to view their instructables?
+- Will a user need to sign in to view their projects?
 
-  - Yes, in order to view their instructables, a user must log in.
+  - Yes, in order to view their projects, a user must log in.
 
 ### Acceptance Criteria
 
-As a logged-in user, I want to be able to post a new instructable.
+As a logged-in user, I want to be able to post a new project.
 
 As a logged-in user, I want to be able to keep track of and view my currently posted projects so that I can edit my work.
 
@@ -219,9 +217,10 @@ Given that I am a Logged in user I want to be able to "favorite" a project.
 
 As a logged-in user I want to be able to view all the projects that I have favorited so that I can keep track of projects I'm interested in.
 
-As a logged-in user I want to be able to click on every project on my favorites list to be redirected to the instructables page so that I can try making it or comment on that instructable.
+As a logged-in user I want to be able to click on every project on my favorites list to be redirected to the projects page so that I can try making it or comment on that project.
 
 As a logged-in user I want to be able to un-favorite a project so as to remove it from my favorites list.
+
 
 # Project Comments
 
