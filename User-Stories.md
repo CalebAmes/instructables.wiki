@@ -310,7 +310,7 @@ As a user, I want to be able to search for projects by keyword.
   - Yes, a user can search for projects by keyword.
 
 - How are the keywords stored?
-  - Keywords are stored in Caleb's brain.
+  - Keywords are stored in the Projects table in the database.
 
 ### Acceptance Criteria
 
