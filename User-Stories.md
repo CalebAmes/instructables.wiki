@@ -215,25 +215,28 @@ When a review is at max length any additional characters will not be entered and
 
 ### Projects
 ### Questions:
-What is included in the user's pod page?
-User's shelf's are the podcasts that they have chosen.
-Do all podcasts on a user's podcast page have a type?
-All podcasts have a type when they are in a user's pod page.
-Can a user add or delete podcasts from the podcast page?
-Yes, you can add and delete podcasts from your podcast page
-Is there an api for a user's shelf?
-Yes it can be accessed through /api/shelves/:id
-How is the user's podcast page organized?
-It will be organized by the type that the user assigns to the podcast and through genre.
-Can you view other user's shelves?
-Not at this time.
-Acceptance Criteria:
+* What is included in the user's pod page?  
+    - User's shelf's are the podcasts that they have chosen.  
+* Do all podcasts on a user's podcast page have a type?
+    - All podcasts have a type when they are in a user's pod page.  
+* Can a user add or delete podcasts from the podcast page?  
+    - Yes, you can add and delete podcasts from your podcast page  
+* Is there an api for a user's shelf?
+    - Yes it can be accessed through /api/shelves/:id  
+* How is the user's podcast page organized?  
+    - It will be organized by the type that the user assigns to the podcast and through genre.  
+* Can you view other user's shelves?  
+    - Not at this time.  
+
+### Acceptance Criteria:
+
 Given that I am a Logged in user I want to interact with shelves
 As a logged-in user I want to be able to view all the podcasts I have, sorted by genre so that I can click on the podcasts to be redirected to that podcast's podcasts/:id page
 As a user I want to be able to click on every podcast on my shelf to be redirected to the podcast page so that I can review that podcast, favorite or change that podcast's reviews
 As a user I want to be able to view all the podcasts that I have reviewed so that I can can edit or review them
 As a user I want to be able to View all the podcasts that I have added a status onto so that I can change that podcasts status
 As a user I want to be able to click on the icon/link on my profile page to be redirected to my shelf so that I can So that I can view my shelf
+
 Bonus --- search by genre
 As a logged-in user, I want to be able to search all the pods by genre so that I can be an efficient podcast consumer.
 
