@@ -33,10 +33,7 @@ As an unauthorized user, I want to be able to login to the website via /login, s
 
 ### Acceptance Criteria
 
-Given that I'm a logged-out user and I'm on the /login route:
-
-There will be a form with e-mail, username and password fields.  
-Upon filling out form with valid credentials and submitting, I will be redirected to the homepage at the / route.
+Given that I'm a logged-out user and I'm on the /login route: There will be a form with e-mail, username and password fields. Upon filling out form with valid credentials and submitting, I will be redirected to the homepage at the / route.
 
 Given that I am a logged-in user when I refresh the homepage at the / route:
 Then I will still be logged in
