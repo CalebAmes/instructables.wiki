@@ -256,11 +256,11 @@ As a logged-in user, I want to be able to view/post comments on the hottest proj
 
 Given that I am a Logged in user I want to interact with project comments
 
-As a user I want to be able to view comments
-As a user I want to be able to create new comments
-As a user I want to be able to delete my own comments
-As a user I want to be able to upvote a comment.
-As a user I want to be able to view upvotes on a comment.
+As a user I want to be able to view comments  
+As a user I want to be able to create new comments  
+As a user I want to be able to delete my own comments  
+As a user I want to be able to upvote a comment.  
+As a user I want to be able to view upvotes on a comment.  
 
 # Categories
 
