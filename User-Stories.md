@@ -38,14 +38,13 @@ Given that I'm a logged-out user and I'm on the /login route:
 There will be a form with e-mail, username and password fields.  
 Upon filling out form with valid credentials and submitting, I will be redirected to the homepage at the / route.
 
-Given that I am a logged-in user when I refresh the homepage at the / route
+Given that I am a logged-in user when I refresh the homepage at the / route:
 Then I will still be logged in
 
-Given that I am a logged-out user when I try to publish a project at the /create route
+Given that I am a logged-out user when I try to publish a project at the /create route:
 Then I will be prompted to login or sign up.
 
-When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button  
-Then at the top of the form, I will see a red message "Invalid Login, please try again."
+When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button: Then at the top of the form, I will see a red message "Invalid Login, please try again."
 
 # Sign up
 
