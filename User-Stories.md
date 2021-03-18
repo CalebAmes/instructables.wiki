@@ -266,7 +266,7 @@ As a user I want to be able to delete my own comments
 As a user I want to be able to upvote a comment.
 As a user I want to be able to view upvotes on a comment.
 
-# Filter Projects By Categories
+# Categories
 
 As a logged-in user, I want to be able to filter projects by category, so I can find projects I'm interested in.
 
@@ -291,7 +291,7 @@ As a logged-in user, I want to be able to filter projects by category, so I can 
 - Will projects be suggested for a user based on their favorite projects?
   - No, but there will be featured projects.
 
-# Search By Keywords
+# Keywords
 
 As a user, I want to be able to search for projects by keyword.
 
