@@ -103,17 +103,17 @@ Then I will be redirected to home page at the / route as a logged out user
 As a logged-in or logged-out user, I want to be able to see a list of featured projects organized by category.
 
 ### Questions
-Will the users need to sign in to view the projects?
-No, a user can view the projects without being logged in.
+* Will the users need to sign in to view the projects?
+    - No, a user can view the projects without being logged in.
 
-Will the Projects be organized by category?  
-Yes, the Projects will be organized by category
+* Will the Projects be organized by category?  
+   - Yes, the Projects will be organized by category
 
-How many projects will the home page display?
-There will be four projects displayed from each category.
+* How many projects will the home page display?
+    - There will be four projects displayed from each category.
 
-Will the home page show how many favorites a project has?
-Yes, the user will see how many favorites a project has on the home page.
+* Will the home page show how many favorites a project has?
+    - Yes, the user will see how many favorites a project has on the home page.
 
 ### Acceptance Criteria
 Given that I am a logged-in user, I want to interact with the project feed on the home page.
@@ -177,12 +177,11 @@ Given that I am a Logged in user I want to interact with the status
 As a user I want to be able to see an icon next to a podcast name that references a status so that I can review the podcasts that I favorited, go back to the ones I am interested in or add a review if I have not already
 As a user I want to be able to see all of the podcasts with that I have given that status to so that I can look back on the podcasts that I either liked or was interested in in the past
 
-
 # Project Comments
 As a logged-in user, I want to be able to view/post reviews on the hottest podcasts so that I can feel amazing.
 
 ### Questions
-Where will users be able to view reviews?
+Where will users be able to view comments?
 
 Users will be able to review their reviews on their shelf
 Can users create reviews?
