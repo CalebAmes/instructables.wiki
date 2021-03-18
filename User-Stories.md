@@ -318,8 +318,6 @@ Given that I am a logged-in user I want to interact with keywords
 
 As a User I want to be able to add keywords to a project so that I can make the subject or interest more clear
 
-As a user I want to be able to create a new keyword to add to a project ??
-
-As a user I want to be able to look through other keywords that have been used before so that I can look through a list of keywords that have been used to tag a project
+As a user I want to be able to create a new keyword to add to a project
 
 As a user I want to be able to edit my projects keywords so that I can update the keywords
