@@ -188,7 +188,10 @@ As a logged-in user, I want to create a new project.
 
 - Will a user need to sign in to view their projects?
 
-  - Yes, in order to view their projects, a user must log in.
+  - Yes, in order to view their projects, a user must log in.  
+
+- Will a logged-in user be able to delete a project?
+    - Yes, a logged in use can delete their own projects if they would like to.
 
 ### Acceptance Criteria
 
