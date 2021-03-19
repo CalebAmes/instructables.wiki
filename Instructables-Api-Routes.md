@@ -1,6 +1,6 @@
 # Instructables Backend API Routes
 
-This is the backend API routes for the Instructables
+This is the backend API routes for Instructables
 
 ### List all projects: GET /api/projects
 
