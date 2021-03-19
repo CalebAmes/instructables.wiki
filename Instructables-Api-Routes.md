@@ -2,8 +2,6 @@
 
 This is the backend API routes for the Instructables
 
-[Skip to line 123](#L123)
-
 ### List all projects: GET /api/projects
 
 This route returns all projects returning an id, referenced user, title, category_id, keywords, intro_img, intro.
