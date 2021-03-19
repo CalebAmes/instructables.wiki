@@ -2,7 +2,7 @@ Welcome to the instructables wiki!
 
 [Feature List](/Feature-List)
 
-[User Stories](/User-Stories)
+[User Stories](/wiki/User-Stories)
 
 [Database Schema](/Database-Schema)
 
