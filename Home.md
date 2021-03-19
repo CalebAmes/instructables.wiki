@@ -1,9 +1,9 @@
 Welcome to the instructables wiki!
 
-[Feature List](/Feature-List)
+[Feature List](https://github.com/CalebAmes/instructables/wiki/Feature-List)
 
-[User Stories](/wiki/User-Stories)
+[User Stories](https://github.com/CalebAmes/instructables/wiki/User-Stories)
 
-[Database Schema](/Database-Schema)
+[Database Schema](https://github.com/CalebAmes/instructables/wiki/Database-Schema)
 
-[API Routes](/Instructables-Api-Routes)
+[API Routes](https://github.com/CalebAmes/instructables/wiki/Instructables-Api-Routes)
