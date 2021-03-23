@@ -315,7 +315,6 @@ The payload that you must send looks like this:
 ```javascript
 {
   step_count: 1,
-  project_id: 5,
   step_img: "img-url",
   step: "This is a new step that you should probably do"
 }
@@ -396,7 +395,6 @@ The payload that you must send looks like this:
 ```javascript
 {
   step_count: 1,
-  project_id: 5,
   step_img: "img-url",
   step: "This is my new edited step"
 }
