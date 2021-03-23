@@ -340,19 +340,16 @@ The payload that you must send looks like this:
   steps: [
     {
       step_count: 1,
-      project_id: 5,
       step_img: "img-url",
       step: "This is a new step that you should probably do, and my first step"
     },
     {
       step_count: 2,
-      project_id: 5,
       step_img: "img-url",
       step: "This is a new step again that you should probably do and my second one"
     },
     {
       step_count: 3,
-      project_id: 5,
       step_img: "img-url",
       step: "This is a new step again again that you should probably do and my final one"
     }
